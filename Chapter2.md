@@ -138,3 +138,114 @@ Since we have provided a good amount of examples above setting variables, I will
 A variable is something that holds a value that may change. In simplest terms, a variable is just a box that you can put stuff in. You can use variables to store all kinds of stuff, but for now, we are just going to look at storing numbers in variables. The equal sign (=) is used to assign a value to a variable.
 
 More examples of variables can be found [here](https://docs.python.org/3.4/tutorial/introduction.html)
+
+
+# Data types
+
+## Working with Booleans
+
+This portion will be short for now, as I don't want to get too far into Booleans without talking about relational and operational operators.  For now we will just provide a brief description.
+
+Boolean data types are True and False. Internal to Python, True is stored as a 1 and False is stored as 0 (binary integer).
+
+Here is a simply example:
+
+```shell
+>>> isequal = 5==5
+>>> isequal
+True
+```
+
+In the above example evaluating the variable that we assigned the evaluation of 5==5 stored the bool value True.  This is because 5 does indeed equal itself as a integer, so the Bool result of the operation is stored in the variable isequal.
+
+Now we will try another:
+
+```shell
+>>> isequal = 4==5
+>>> isequal
+False
+```
+
+In the above example, our bool result this time is False, as 4 does not equal 5.
+
+## Working with numbers
+
+Different examples of numbers within python are as follows:
+```
+integers:  42
+floats:  3.49283
+long: 20L
+binary integers: bin(20)
+```
+
+Standard arithmetic operators 
+```
+>>> 2+2
+4
+>>> 6-3
+3
+>>> 3*8
+24
+>>> 132/2
+66
+
+```
+
+You can also perform modules:
+```
+>>> 6 % 3
+0
+>>> 3 % 2
+1
+```
+
+Exponent Operator:
+```
+>>> 2 ** 4
+16
+```
+
+Python is capable of mixing different variations of numbers, such as adding integer with float.
+
+```
+>>> 1+2.2
+3.2
+```
+
+Also, just as in real life, arithmetic in python follows standard order operations MDAS.
+
+```
+>>> 3+4*5
+23
+```
+
+If you want to override the order of precedence, you can do so as follows:
+
+```
+>>> (2+3)*4
+20
+```
+
+You can also see the power of a number by using the pow() method (we will describe methods in further detail in future chapters).
+
+```
+>>> pow(2,3)
+8
+```
+
+Absolute value can be determined using the abs() method.
+
+```
+>>> abs(-2)
+2
+```
+
+Round will provide the nearest rounded number using the round() method.
+
+```
+>>> round(2.4)
+2
+```
+
+Much more advanced mathematics can also be performed with the "math" module, which will will introduce as well as what modules are in future chapters.
+
