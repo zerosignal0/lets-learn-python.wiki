@@ -249,3 +249,75 @@ Round will provide the nearest rounded number using the round() method.
 
 Much more advanced mathematics can also be performed with the "math" module, which will will introduce as well as what modules are in future chapters.
 
+
+## Strings
+
+Strings are any sequence of characters specified within single / double quotation.  There is no difference in using either single or double quotes for strings, however you must match sets.  This means you can't start a string expression with single quotes and end it with a double quote.
+
+```shell
+>>> var = 'Hello, World!'
+>>> var = "Hello, world!"
+```
+
+You can concatenate strings, as we have seen earlier in this chapter.
+
+```shell
+>>> str1 = "Hello, World!"
+>>> str2 = " Goodbye, World!"
+>>> str3 = str1 + str2
+>>> str3
+'Hello, World! Goodbye, World!'
+```
+
+There are quite a few built-in operations / functions that we can use with strings in order to determine all different aspects about them.  One is called the length function, len().  As you will see in the example len will provide the amount of characters that make up a string.
+
+```shell
+>>> str1 = "Hello, World!"
+>>> len(str1)
+13
+```
+
+Strings are stored as sequences within python, which allows for you to access any single character within a sequence of characters.  This sequencing looks similar to an array for some of you that may be familiar with arrays from other languages.  An example below will show accessing the first and last character of a string.  There are plenty of other ways to dynamically slice strings as well, we will touch upon them in later chapters.
+
+```shell
+>>> str = "Hello, World!"
+>>> str[0]
+'H'
+>>> str[13]
+'!'
+```
+
+You can also slice the above example, which will provide you with a segment of characters from a starting position to ending position.
+
+```shell
+>>> str = "Hello, World!"
+>>> str[0:5]
+'Hello'
+```
+
+Some other slice examples:
+
+```shell
+>>> str = "Hello, World!"
+>>> str[4:]
+'o, World!'
+>>> str[:5]
+'Hello'
+```
+
+You can also use an operator called split split(), to split a string on a specific character.  For example, lets take a comma separated sequence and use split().  This will introduce you to a new return data type called a list [].  Lists are denoted by square braces and contain a series of other data types within them (we will go over lists later in this chapter).
+
+```shell
+>>> str = 'h,e,l,l,o'
+>>> str.split(',')
+['h', 'e', 'l', 'l', 'o']
+```
+
+You can remove spaces from on the extreme left / right of a string, the strip() operator can remove them.
+
+```shell
+>>> str = ' hello, world!  '
+>>> str.strip()
+'hello, world!'
+```
+
