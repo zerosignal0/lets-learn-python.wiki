@@ -321,3 +321,80 @@ You can remove spaces from on the extreme left / right of a string, the strip() 
 'hello, world!'
 ```
 
+# List data-type
+
+This is an introduction to the lists data type.  We will not go into full details about EVERYTHING lists have available, as these will be covered in future chapters.  
+
+Lists are almost self describing as a "list" of objects.  This list can contain any data types like strings, int and even other lists.  A list is represented by "[]" square bracing.  
+
+There are a few different ways to create a new list can be created.  For these chapters we will focus on creating new lists by simply using [], as shown below.
+
+```shell
+>>> mylist = []
+>>> type(mylist)
+<class 'list'>
+```
+
+You can add objects to a list by using the append() operation on a list.  **NOTE** we will go into removing items from lists later.
+
+```shell
+>>> mylist = []
+>>> mylist.append(1)
+[1]
+```
+
+If you want to access a specific list item, or element, you can provide an index value as follows:
+
+```shell
+>>> mylist = [1,2,3]
+>>> mylist[1]
+2
+```
+
+We can also access slices of lists, the same way we were able to with strings.  This will provide another list containing only the values of index number 1-2.
+
+```shell
+>>> mylist = [1,2,3,4]
+>>> mylist[0:2]
+[1, 2]
+```
+
+As we had discussed previously, you can also use the len() operator to provide the length, or in this case number of elements in a list.
+
+```shell
+>>> mylist = [1,2,3]
+>>> len(mylist)
+3
+```
+
+You can concatenate lists together as well, such as the example below.
+
+```shell
+>>> mylist1 = ['a','b','c']
+>>> mylist2 = [4,5,6]
+>>> mylist3 = mylist1 + mylist2
+['a', 'b', 'c', 4, 5, 6]
+```
+
+Finally, you can add a sub list into a list and even access specific items from within the sublist.
+
+```shell
+>>> mylist1 = ['a', 'b', 'c']
+>>> mylist2 = [1, 2, 3, mylist1]
+>>> mylist2
+[1, 2, 3, ['a', 'b', 'c']
+>>> mylist2[3]
+['a', 'b', 'c']
+>>> mylist2[3][0]
+'a'
+```
+
+
+
+# Dictionaries data-type
+
+This is an introduction to the dictionary data type.  We will not go into full details about EVERYTHING dictionaries have available, as these will be covered in future chapters.
+
+# Tuple data-type
+
+This is an introduction to the tuple data type.  We will not go into full details about EVERYTHING tuples have available, as these will be covered in future chapters.
